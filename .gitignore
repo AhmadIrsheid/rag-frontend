@@ -1,0 +1,28 @@
+# ---------- Node ----------
+node_modules/
+dist/
+dist-ssr/
+.vite/
+*.local
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# ---------- Env ----------
+.env
+.env.*
+!.env.example
+
+# ---------- Installers / archives ----------
+*.exe
+*.msi
+*.zip
+*.crdownload
+
+# ---------- OS / Editor ----------
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
